@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gumbaynggirr Model</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: rgb(248, 244, 241);
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    .actions {
+      display: flex;
+      gap: 24px;
+      align-items: center;
+      justify-content: center;
+      flex-wrap: wrap;
+      padding: 24px;
+    }
+
+    .button {
+      min-width: 260px;
+      padding: 22px 34px;
+      border-radius: 14px;
+      background: #1f2937;
+      color: #fff;
+      text-decoration: none;
+      text-align: center;
+      font-size: 1.25rem;
+      font-weight: 700;
+      transition: transform 0.2s ease, background 0.2s ease, box-shadow 0.2s ease;
+      box-shadow: 0 8px 22px rgba(0, 0, 0, 0.12);
+    }
+
+    .button:hover {
+      background: #111827;
+      transform: translateY(-3px);
+      box-shadow: 0 12px 28px rgba(0, 0, 0, 0.16);
+    }
+
+    .button:focus-visible {
+      outline: 3px solid #2563eb;
+      outline-offset: 4px;
+    }
+
+    @media (max-width: 620px) {
+      .actions {
+        flex-direction: column;
+        width: 100%;
+      }
+
+      .button {
+        width: min(100%, 340px);
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="actions">
+    <a class="button" href="networking.png">See How It Works</a>
+    <a class="button" href="https://gumbaynggirr.arpanlabs.com/">Chat With the Model</a>
+  </main>
+</body>
+</html>
